@@ -1,5 +1,6 @@
-L'indice generale contiene l'elenco completo dei libri letti, da leggere e 
+L'indice generale contiene l'elenco completo dei libri letti e da leggere
 
 =Libri letti=
 ==2021==
 [[Grazie, Jeeves]]
+[[Centri e periferie]]
