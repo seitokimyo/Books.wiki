@@ -2,8 +2,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 
 =Libri letti=
 ==2021==
-{|Titolo|Autore
-[[Grazie, Jeeves]]| [[Wodehouse]]
+{|Titolo|Autore|
+[[Grazie, Jeeves]]| [[Wodehouse]]|
 <br>[[Centri e periferie]]| [[Gianfranco Viesti]]|}
 ==2020==
 [[Il nome della rosa]]| [[Umberto Eco]]
