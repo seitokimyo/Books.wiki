@@ -1,3 +1,3 @@
 [[Home]]
-[[Indice generale]]
-[[Autori]]
+<br>[[Indice generale]]
+<br>[[Autori]]
