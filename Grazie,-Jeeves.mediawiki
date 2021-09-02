@@ -9,7 +9,7 @@ I libri di Wodehouse li avevo addocchiati da tempo, più o meno da quando lessi 
 
 =Contenuti notevoli=
 Molti ma non ho preso appunti. Alcuni passaggi meriterebbero di essere ricordati.
-<q>Una delle celebri frasi di Jeeves<q/>
+<blockquote>Una delle frasi famose di Jeeves</blockquote>
 
 =Collegamenti esterni=
 [https://books.google.it/books/about/Grazie_Jeeves.html?id=v3-jPAAACAAJ&redir_esc=y La scheda su Google Books]
