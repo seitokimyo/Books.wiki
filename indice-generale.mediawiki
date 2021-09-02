@@ -4,7 +4,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ==2021==
 {|
 |-
-|Titolo, Autore
+! Titolo
+! Autore
 |[[Grazie, Jeeves]],[[Wodehouse]]|
 |[[Centri e periferie]],[[Gianfranco Viesti]]
 |}
