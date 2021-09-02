@@ -12,3 +12,9 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 [[Altre inquisizioni]] [[Jorge Louis Borges]]
 
 =Libri da leggere=
+{|
+|-
+| Riga 1, cella 1
+|-
+| Riga 2, cella 1
+|}
