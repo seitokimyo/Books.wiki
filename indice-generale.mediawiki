@@ -6,7 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |-
 ! Titolo
 ! Autore
-![[Grazie, Jeeves]],[[Wodehouse]]|
+![[Grazie, Jeeves]]
+![[Wodehouse]]
 |[[Centri e periferie]],[[Gianfranco Viesti]]
 |}
 ==2020==
