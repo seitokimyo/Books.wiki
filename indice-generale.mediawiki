@@ -5,8 +5,15 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 {|
 ! Titolo
 ! Autore
-<br>|[[Grazie, Jeeves]],[[Wodehouse]]
-|[[Centri e periferie]],[[Gianfranco Viesti]]
+|-
+|[[Grazie, Jeeves]]
+|[[Wodehouse]]
+|-
+|[[Centri e periferie]] 
+|[[Gianfranco Viesti]]
+|-
+|[[Diario I]] 
+|[[Anais Nin]]
 |}
 ==2020==
 [[Il nome della rosa]]| [[Umberto Eco]]
