@@ -4,7 +4,7 @@ Nella Repository sono disponibili i file con l'elenco delle letture e presto ver
 =Tipi di schede=
 Ci sono vari tipi di schede: le schede libro, quelle di reading list, quelle degli autori e quelle tematiche.
 =Indici=
-Ci sono anche vari tipi di indici: l' [[indice generale]] che riporta l'elenco completo dei libri suddivisi in varie categorie, l'indice delle reading list e quella degli autori.
+Ci sono anche vari tipi di indici: l' [[indice generale]] che riporta l'elenco completo dei libri suddivisi in varie categorie, l'[[indice delle reading list]] e quella degli autori.
 
  
 
