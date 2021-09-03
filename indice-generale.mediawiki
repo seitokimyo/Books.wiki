@@ -14,6 +14,9 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
+|-
+|[[Silicon Valley]] 
+|[[---]]
 |}
 ==2020==
 [[Il nome della rosa]]| [[Umberto Eco]]
