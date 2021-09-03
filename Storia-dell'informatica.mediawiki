@@ -1,5 +1,5 @@
 =Perché questa reading list=
-Mi piace leggere 
+Di tanto in tanto mi piace leggere storie di informatica, soprattutto 
 
 =Elenco libri letti=
 [[Silicon Valley]]
@@ -10,6 +10,7 @@ Mi piace leggere
 
 =Elenco libri da leggere=
 [[Amiga]]
+<br>[[The Woz]]
 
 =Progetti oltre la lettura=
 I progetti di emulazione, di computer vintage e di 
