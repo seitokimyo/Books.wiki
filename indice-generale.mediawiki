@@ -6,6 +6,9 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Titolo
 ! Autore
 |-
+|[[Le leggi delle mappe mentali]] 
+|[[Tony Buzan]]
+|-
 |[[Grazie, Jeeves]]
 |[[Wodehouse]]
 |-
