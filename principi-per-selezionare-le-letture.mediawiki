@@ -11,10 +11,13 @@ Quando la lettura fa emergere dei temi, questi possono essere sviluppati anche o
 
 =L'Almanacco=
 Grazie alle letture ed alle ricerche correlate si costruiscono giorno dopo giorno ed in maniera semi automatica un vero e proprio almanacco.
-Posso pensare a quale strumento può rendere più compiuto la redazione dell'almanacco: un calendario su excel? una sorta di diario log? un blog? Un'agenda che sia un po' di tutte queste cose? Questo oggetto dovrebbe crearsi da se, potrebbe richiedere giusto un'attività di compilazione saltuaria (mensile? trimestrale? annuale?) per sistemare i dati prodotti: raccolta di link, libri letti, libri registrati, libri acquisiti. Incrociando questi input con date, google trends, notizie ecc... dovrebbe scaturire il nuovo oggetto. Potrebbe anche essere fatto a fine anno. Potrebbe essere un post con i link più signigficativi mese per mese, con estratti dall'agenda e da altri elementi bio, news ecc...
+Posso pensare a quale strumento può rendere più compiuto la redazione dell'almanacco: un calendario su excel? una sorta di diario log? un blog? Un'agenda che sia un po' di tutte queste cose? Questo oggetto dovrebbe crearsi da se, potrebbe richiedere giusto un'attività di compilazione saltuaria (mensile? trimestrale? annuale?) per sistemare i dati prodotti: raccolta di link, libri letti, libri registrati, libri acquisiti. Incrociando questi input con date, google trends, notizie ecc... dovrebbe scaturire il nuovo oggetto. Potrebbe anche essere fatto a fine anno. Potrebbe essere un post con i link più significativi mese per mese, con estratti dall'agenda e da altri elementi bio, news ecc...
 
 =Il Wiki=
-Ed ecco come alla fine sono arrivato al wiki<ref>fino al punto precedente si</ref>
+Ed ecco come alla fine sono tornato al wiki<ref>fino al punto precedente si tratta di appunti che avevo scritto una notte di fine agosto</ref>: perché quello che stavo descrivendo assomigliava molto ad uno strumento che conoscevo bene e che avevo utilizzato molto in passato proprio per organizzare informazioni e apprendimenti.
 
+=Mappe mentali=
+Ed un altro strumento in cui sono incappato poco dopo, proprio grazie ad una lettura <ref>[[il potere nascosto degli ipersensibili]]</ref> può essere il naturale completamento del wiki: le mappe mentali hanno molto in comune con i wiki, nel sistematizzare le informazioni. Possono essere anche ottimi strumenti di creazione di nuovi collegamenti, informazioni ecc...
 
+=Note=
 <references/>
