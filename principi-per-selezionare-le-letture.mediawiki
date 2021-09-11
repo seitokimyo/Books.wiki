@@ -9,4 +9,12 @@ Questa è esattamente una delle modalità che sto enunicando per programmarne l'
 Quando la lettura fa emergere dei temi, questi possono essere sviluppati anche oltre i libri.
 <br>Un primo esempio viene suggerito proprio dalle storie dei personal computer: la progettazione di emulatori, la ricerca di materiali a corredo delle lettur (newsletter, video di eventi citati, foto e approfondimenti). L'archiviazione di materiale, la creazione di una pagina dedicata possono essere tutte attività che vanno oltre la lettura e che costruiscono nuovi interessi.
 
-=
+=L'Almanacco=
+Grazie alle letture ed alle ricerche correlate si costruiscono giorno dopo giorno ed in maniera semi automatica un vero e proprio almanacco.
+Posso pensare a quale strumento può rendere più compiuto la redazione dell'almanacco: un calendario su excel? una sorta di diario log? un blog? Un'agenda che sia un po' di tutte queste cose? Questo oggetto dovrebbe crearsi da se, potrebbe richiedere giusto un'attività di compilazione saltuaria (mensile? trimestrale? annuale?) per sistemare i dati prodotti: raccolta di link, libri letti, libri registrati, libri acquisiti. Incrociando questi input con date, google trends, notizie ecc... dovrebbe scaturire il nuovo oggetto. Potrebbe anche essere fatto a fine anno. Potrebbe essere un post con i link più signigficativi mese per mese, con estratti dall'agenda e da altri elementi bio, news ecc...
+
+=Il Wiki=
+Ed ecco come alla fine sono arrivato al wiki<ref>fino al punto precedente si</ref>
+
+
+<references/>
