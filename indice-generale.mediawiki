@@ -6,6 +6,14 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Titolo
 ! Autore
 |-
+|[[Diario I]]
+|[[Anais Nin]]
+|-
+|[[L'altro mondo]]
+|-
+|[[Burocrazia]]
+|[[David Graeber]]
+|-
 |[[Le leggi delle mappe mentali]] 
 |[[Tony Buzan]]
 |-
