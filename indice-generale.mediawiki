@@ -5,66 +5,91 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 {|
 ! Titolo
 ! Autore
+! Genere
 |-
 |[[Diario I]]
 |[[Anais Nin]]
+|[[Diario]]
 |-
 |[[L'altro mondo]]
 |[[Fabio Deotto]]
+|[[No fiction]]
 |-
 |[[Burocrazia]]
 |[[David Graeber]]
+|[[Saggio]]
 |-
 |[[Il Codice Da Vinci]]
 |[[Dan Brown]]
+|[[Romanzo]]
 |-
 |[[La colomba pugnalata]]
 |[[Pietro Citati]]
+|[[Saggio]]
 |-
 |[[Le leggi delle mappe mentali]] 
 |[[Tony Buzan]]
+|[[Manuale]]
 |-
 |[[Le nostre anime di notte]]
 |[[Kent Haruf]]
+|[[Romanzo]]
 |-
 |[[L'amante di Lady Chatterley]]
 |[[D.H. Lawrence]]
+|[[Romanzo]]
 |-
 |[[Il più grande uomo del pleistocene]]
 |[[Ray Lewis]]
+|[[Romanzo]]
 |-
 |[[Silicon Valley]] 
 |[[---]]
+|[[Saggio]]
 |-
 |[[Grazie, Jeeves]]
 |[[Wodehouse]]
+|[[Romanzo]]
 |-
 |[[Centri e periferie]] 
 |[[Gianfranco Viesti]]
+|[[Saggio]]
 |-
 |[[Storia Universale dell'infamia]] 
 |[[Jorge Louis Borges]]
+|[[Racconti]]
 |-
 |[[Il potere segreto degli ipersensibili]] 
 |[[Christine Petitcollin]]
+|[[Saggio]]
 |-
 |[[Lettera al mio giudice]] 
 |[[George Simenon]]
+|[[Romanzo]]
 |-
 |[[Autunno]] 
 |[[Ali Smith]]
+|[[Romanzo]]
 |-
 |[[Sapiens. Da animali a dei]] 
 |[[Yuval Noah Harari]]
+|[[Saggio]]
 |-
 |[[Il grande sonno]] 
 |[[Raymond Chandler]]
+|[[Romanzo]]
 |-
 |[[The Box]] 
 |[[Marc Levinson]]
+|[[Saggio]]
+|-
+|[[Le nuove vie della seta]] 
+|[[Peter Frankopan]]
+|[[Saggio]]
 |-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
+|[[Romanzo]]
 |}
 ==2020==
 [[Il nome della rosa]]| [[Umberto Eco]]
