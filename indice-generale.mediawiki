@@ -15,8 +15,26 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Burocrazia]]
 |[[David Graeber]]
 |-
+|[[Il Codice Da Vinci]]
+|[[Dan Brown]]
+|-
+|[[La colomba pugnalata]]
+|[[Pietro Citati]]
+|-
 |[[Le leggi delle mappe mentali]] 
 |[[Tony Buzan]]
+|-
+|[[Le nostre anime di notte]]
+|[[Kent Haruf]]
+|-
+|[[L'amante di Lady Chatterley]]
+|[[D.H. Lawrence]]
+|-
+|[[Il più grande uomo del pleistocene]]
+|[[Ray Lewis]]
+|-
+|[[Silicon Valley]] 
+|[[---]]
 |-
 |[[Grazie, Jeeves]]
 |[[Wodehouse]]
@@ -24,11 +42,11 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Centri e periferie]] 
 |[[Gianfranco Viesti]]
 |-
+|[[Storia Universale dell'infamia]] 
+|[[JOrge Louis Borges]]
+|-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
-|-
-|[[Silicon Valley]] 
-|[[---]]
 |}
 ==2020==
 [[Il nome della rosa]]| [[Umberto Eco]]
