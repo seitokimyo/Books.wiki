@@ -43,7 +43,19 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Gianfranco Viesti]]
 |-
 |[[Storia Universale dell'infamia]] 
-|[[JOrge Louis Borges]]
+|[[Jorge Louis Borges]]
+|-
+|[[Il potere segreto degli ipersensibili]] 
+|[[Christine Petitcollin]]
+|-
+|[[Lettera al mio giudice]] 
+|[[George Simenon]]
+|-
+|[[Autunno]] 
+|[[Ali Smith]]
+|-
+|[[Sapiens. Da animali a dei]] 
+|[[Yuval Noah Harari]]
 |-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
