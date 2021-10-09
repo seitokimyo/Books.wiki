@@ -57,6 +57,12 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Sapiens. Da animali a dei]] 
 |[[Yuval Noah Harari]]
 |-
+|[[Il grande sonno]] 
+|[[Raymond Chandler]]
+|-
+|[[The Box]] 
+|[[Marc Levinson]]
+|-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
 |}
