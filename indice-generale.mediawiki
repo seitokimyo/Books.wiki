@@ -111,6 +111,18 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Peter Frankopan]]
 |[[Saggio]]
 |-
+|[[Leonardo da Vinci]]
+|[[Walter Isaacson]]
+|[[Biografia]]
+|-
+|[[Denominazione di origine inventata]]
+|[[Alberto Grandi]]
+|[[Saggio]]
+|-
+|[[Le città invisibili]]
+|[[Italo Calvino]]
+|[[Romanzo]]
+|-
 |[[Gita al faro]] 
 |[[Virginia Woolf]]
 |[[Romanzo]]
