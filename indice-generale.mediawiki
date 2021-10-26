@@ -7,7 +7,11 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Autore
 ! Genere
 |-
-|[[L'errore do Cartesio]]
+|[[Il lettore sul lettino]]
+|[[Guido Vitiello]]
+|[[Saggio]]
+|-
+|[[L'errore di Cartesio]]
 |[[Antonio R. Damasio]]
 |[[Saggio]]
 |-
