@@ -7,6 +7,26 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Autore
 ! Genere
 |-
+|[[L'errore do Cartesio]]
+|[[Antonio R. Damasio]]
+|[[Saggio]]
+|-
+|[[La filosofia e la vita etica]]
+|[[Piergiorgio Donatelli]]
+|[[Saggio]]
+|-
+|[[Stoner]]
+|[[John Williams]]
+|[[Romanzo]]
+|-
+|[[La ragazza del convenience store]]
+|[[Murata Sayaka]]
+|[[Romanzo]]
+|-
+|[[Mappe mentali]]
+|[[Matteo Salvo]]
+|[[Manuale]]
+|-
 |[[Diario I]]
 |[[Anais Nin]]
 |[[Diario]]
