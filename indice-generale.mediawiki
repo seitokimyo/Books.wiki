@@ -7,6 +7,34 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Autore
 ! Genere
 |-
+|[[Yoga]]
+|[[Emmanuel Carrere]]
+|[[Romanzo]
+|-
+|[[An Economist Walks into a Brothel]]
+|[[Allison Schrager]]
+|[[Saggio]
+|-
+|[[Corruzione e anticorruzione]]
+|[[Enrico Carloni]],[[Raffaele Cantone]]
+|[[Saggio]
+|-
+|[[Limonov]]
+|[[Emmanuel Carrere]]
+|[[Saggio]
+|-
+|[[Sergio Marchionne]]
+|[[Tommaso Ebhardt]]
+|[[Biografia]
+|-
+|[[Basta dirlo]]
+|[[Paolo Borzacchiello]]
+|[[Saggio]
+|-
+|[[Insieme]]
+|[[Richard Sennett]]
+|[[Saggio]
+|-
 |[[Il lettore sul lettino]]
 |[[Guido Vitiello]]
 |[[Saggio]]
