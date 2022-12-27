@@ -8,7 +8,7 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Genere
 |-
 |[[Yoga]]
-|[[https://it.wikipedia.org/wiki/Emmanuel_Carr%C3%A8re Emmanuel Carrere]]
+|[[https://it.wikipedia.org/wiki/Emmanuel_Carrère Emmanuel Carrere]]
 |[[Romanzo]]
 |-
 |[[An Economist Walks into a Brothel]]
