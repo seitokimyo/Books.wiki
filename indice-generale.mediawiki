@@ -8,8 +8,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Genere
 |-
 |[[Le ricette della signora Tokue]]
-|[https://it.wikipedia.org/wiki/Emmanuel_Carrère Emmanuel Carrere]
 |[https://www.goodreads.com/author/show/14160513.Durian_Sukegawa Durian Sukegawa]
+|[[Romanzo]]
 |-
 |[[An Economist Walks into a Brothel]]
 |[[Allison Schrager]]
