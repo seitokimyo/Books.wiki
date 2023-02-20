@@ -5,7 +5,6 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 {| class="wikitable"
 ! Titolo
 ! Autore
-! Genere
 |-
 | Biografia del silenzio || Pablo d'Ors
 |-
