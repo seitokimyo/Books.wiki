@@ -2,20 +2,61 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 
 =Libri letti=
 ==2022==
-{|
+{| class="wikitable"
 ! Titolo
 ! Autore
 ! Genere
 |-
-|[[Le ricette della signora Tokue]]
-|[https://www.goodreads.com/author/show/14160513.Durian_Sukegawa Durian Sukegawa]
-|[[Romanzo]]
+| Biografia del silenzio || Pablo d'Ors
 |-
-|[[An Economist Walks into a Brothel]]
-|[[Allison Schrager]]
-|[[Saggio]]
+| Il buio oltre la siepe || Harper Lee
+|-
+| La regola del rischio || Matteo Severgnini
+|-
+| La bellezza e l'anima: Come l'esperienza del bello cambia la nostra vita || Piero Ferrucci
+|-
+| The Science of Nutrition: Debunk the Diet Myths and Learn How to Eat Well for Health and Happiness || Rhiannon Lambert
+|-
+| Saggi su Proust || Bernard de Fallois
+|-
+| Vivere a pieno: Scienza e pratica per raggiungere salute, prestazione e felicità (Crescita personale Vol. 1) || Filippo Ongaro
+|-
+| L'arte di correre || Haruki Murakami
+|-
+| Il cervello felice || John  Arden
+|-
+| Il metodo Ongaro || Filippo Ongaro
+|-
+| Breviario di resistenza alimentare. 64 regole per mangiare bene || Michael Pollan
+|-
+| Le otto montagne || Paolo Cognetti
+|-
+| Il sospetto || Friedrich Dürrenmatt
+|-
+| Isola || Siri Ranva Hjelm Jacobsen
+|-
+| From Strength to Strength: Finding Success, Happiness, and Deep Purpose in the Second Half of Life || Arthur C. Brooks
+|-
+| Il grande Gatsby || F. Scott Fitzgerald
+|-
+| La luce smeraldo nell'aria || Donald Antrim
+|-
+| Il sussurro del mondo || Richard Powers
+|-
+| Epepe || Ferenc Karinthy
+|-
+| Save More Tomorrow: Practical Behavioral Finance Solutions to Improve 401(k) Plans || Shlomo Benartzi
+|-
+| Smetti di leggere le notizie. Come sfuggire all'eccesso di informazioni e liberare la mente || Rolf Dobelli
+|-
+| Cronorifugio || Georgi Gospodinov
+|-
+| Klara and the Sun || Kazuo Ishiguro
+|-
+| Fermare Pechino. Capire la Cina per salvare l'Occidente || Federico Rampini
+|-
+| Le ricette della signora Tokue || Durian Sukegawa
 |}
-
 ==2021==
 {| class="wikitable"
 ! Titolo !! Autore
