@@ -17,158 +17,134 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |}
 
 ==2021==
-{|
-! Titolo
-! Autore
-! Genere
+{| class="wikitable"
+! Titolo !! Autore
 |-
-|[[Yoga]]
-|[https://it.wikipedia.org/wiki/Emmanuel_Carrère Emmanuel Carrere]
-|[[Romanzo]]
+| Crossroads ||  Jonathan Franzeni
 |-
-|[[An Economist Walks into a Brothel]]
-|[[Allison Schrager]]
-|[[Saggio]]
+| È gradita la camicia nera || Paolo Berizzi
 |-
-|[[Corruzione e anticorruzione]]
-|[[Raffaele Cantone]]
-|[[Saggio]]
+| Chi ha paura delle riforme: Illusioni, luoghi comuni e verità sulle pensioni || Elsa Fornero
 |-
-|[[Limonov]]
-|[[Emmanuel Carrere]]
-|[[Saggio]]
+| Canto della pianura || Kent Haruf
 |-
-|[[Sergio Marchionne]]
-|[[Tommaso Ebhardt]]
-|[[Biografia]]
+| Yoga || Emmanuel Carrère
 |-
-|[[Basta dirlo]]
-|[[Paolo Borzacchiello]]
-|[[Saggio]]
+| An Economist Walks Into a Brothel: And Other Unexpected Places to Understand Risk || Allison Schrager
 |-
-|[[Insieme]]
-|[[Richard Sennett]]
-|[[Saggio]]
+| Corruzione e anticorruzione: Dieci lezioni || Raffaele Cantone
 |-
-|[[Il lettore sul lettino]]
-|[[Guido Vitiello]]
-|[[Saggio]]
+| Limonov || Emmanuel Carrère
 |-
-|[[L'errore di Cartesio]]
-|[[Antonio R. Damasio]]
-|[[Saggio]]
+| Sergio Marchionne || Tommaso Ebhardt
 |-
-|[[La filosofia e la vita etica]]
-|[[Piergiorgio Donatelli]]
-|[[Saggio]]
+| Basta dirlo. Le parole da scegliere e le parole da evitare per una vita felice || Paolo Borzacchiello
 |-
-|[[Stoner]]
-|[[John Williams]]
-|[[Romanzo]]
+| Insieme: Rituali, piaceri, politiche della collaborazione || Richard Sennett
 |-
-|[[La ragazza del convenience store]]
-|[[Murata Sayaka]]
-|[[Romanzo]]
+| Il lettore sul lettino. Tic, manie e stravaganze di chi ama i libri || Guido Vitiello
 |-
-|[[Mappe mentali]]
-|[[Matteo Salvo]]
-|[[Manuale]]
+| L'errore di Cartesio. Emozione, ragione e cervello umano || António R. Damásio
 |-
-|[[Diario I]]
-|[[Anais Nin]]
-|[[Diario]]
+| La filosofia e la vita etica || Piergiorgio Donatelli
 |-
-|[[L'altro mondo]]
-|[[Fabio Deotto]]
-|[[No fiction]]
+| Stoner || John  Williams
 |-
-|[[Burocrazia]]
-|[[David Graeber]]
-|[[Saggio]]
+| La ragazza del convenience store || Sayaka Murata
 |-
-|[[Il Codice Da Vinci]]
-|[[Dan Brown]]
-|[[Romanzo]]
+| Metti il turbo alla tua mente con le mappe mentali. Per professionisti, manager e studenti che vogliono trovare la rotta verso risultati straordinari. || Matteo Salvo
 |-
-|[[La colomba pugnalata]]
-|[[Pietro Citati]]
-|[[Saggio]]
+| Diario I: 1931-1934 || Anaïs Nin
 |-
-|[[Le leggi delle mappe mentali]] 
-|[[Tony Buzan]]
-|[[Manuale]]
+| L'altro mondo. La vita in un pianeta che cambia || Fabio Deotto
 |-
-|[[Le nostre anime di notte]]
-|[[Kent Haruf]]
-|[[Romanzo]]
+| Burocrazia. Perché le regole ci perseguitano e ci rendono felici || David Graeber
 |-
-|[[L'amante di Lady Chatterley]]
-|[[D.H. Lawrence]]
-|[[Romanzo]]
+| Il codice da Vinci || Dan Brown
 |-
-|[[Il più grande uomo del pleistocene]]
-|[[Ray Lewis]]
-|[[Romanzo]]
+| La colomba pugnalata: Proust e la «Recherche» || Pietro Citati
 |-
-|[[Silicon Valley]] 
-|[[---]]
-|[[Saggio]]
+| Le leggi delle mappe mentali: Come conoscere il più potente strumento del pensiero per utilizzare al massimo il vostro cervello || Tony Buzan
 |-
-|[[Grazie, Jeeves]]
-|[[Wodehouse]]
-|[[Romanzo]]
+| Le nostre anime di notte || Kent Haruf
 |-
-|[[Centri e periferie]] 
-|[[Gianfranco Viesti]]
-|[[Saggio]]
+| L'amante di Lady Chatterley || D.H. Lawrence
 |-
-|[[Storia Universale dell'infamia]] 
-|[[Jorge Louis Borges]]
-|[[Racconti]]
+| Fire In The Valley: The Inside Story Of Silicon Valley's Computer Pioneers || Paul Freiberger
 |-
-|[[Il potere segreto degli ipersensibili]] 
-|[[Christine Petitcollin]]
-|[[Saggio]]
+| Il più grande uomo scimmia del Pleistocene || Roy  Lewis
 |-
-|[[Lettera al mio giudice]] 
-|[[George Simenon]]
-|[[Romanzo]]
+| Grazie, Jeeves || P.G. Wodehouse
 |-
-|[[Autunno]] 
-|[[Ali Smith]]
-|[[Romanzo]]
+| Centri e periferie: Europa, Italia, Mezzogiorno dal XX al XXI secolo || Gianfranco Viesti
 |-
-|[[Sapiens. Da animali a dei]] 
-|[[Yuval Noah Harari]]
-|[[Saggio]]
+| Storia universale dell'infamia || Jorge Luis Borges
 |-
-|[[Il grande sonno]] 
-|[[Raymond Chandler]]
-|[[Romanzo]]
+| Il potere nascosto degli ipersensibili || Christel Petitcollin
 |-
-|[[The Box]] 
-|[[Marc Levinson]]
-|[[Saggio]]
+| Autunno || Ali Smith
 |-
-|[[Le nuove vie della seta]] 
-|[[Peter Frankopan]]
-|[[Saggio]]
+| Lettera al mio giudice || Georges Simenon
 |-
-|[[Leonardo da Vinci]]
-|[[Walter Isaacson]]
-|[[Biografia]]
+| Da animali a dèi: Breve storia dell'umanità || Yuval Noah Harari
 |-
-|[[Denominazione di origine inventata]]
-|[[Alberto Grandi]]
-|[[Saggio]]
+| Il grande sonno (Philip Marlowe, #1) || Raymond Chandler
 |-
-|[[Le città invisibili]]
-|[[Italo Calvino]]
-|[[Romanzo]]
+| The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger || Marc Levinson
 |-
-|[[Gita al faro]] 
-|[[Virginia Woolf]]
-|[[Romanzo]]
+| Le nuove vie della seta. Presente e futuro del mondo || Peter Frankopan
+|-
+| Leonardo da Vinci || Walter Isaacson
+|-
+| Denominazione di origine inventata: Le bugie del marketing sui prodotti tipici italiani || Alberto Grandi
+|-
+| Le città invisibili || Italo Calvino
+|-
+| Il filo infinito: Viaggio alle radici d'Europa || Paolo Rumiz
+|-
+| Comment la méditation a changé ma vie...: et pourrait bien changer la vôtre ! (OJ.PSYCHOLOGIE) || Jeanne Siaud-Facchin
+|-
+| Fuori controllo: Un'antropologia del cambiamento accelerato || Thomas Hylland Eriksen
+|-
+| The Tyranny of Merit: Why the Promise of Moving Up Is Pulling America Apart || Michael J. Sandel
+|-
+| Gita al faro || Virginia Woolf
+|-
+| L'economia dell'informazione || Marco Ziliotti
+|-
+| Gadda. Guida al Pasticciaccio || Maria Antonietta Terzoli
+|-
+| Solaris || Stanisław Lem
+|-
+| Todo modo || Leonardo Sciascia
+|-
+| Sulla lettura || Marcel Proust
+|-
+| Quer pasticciaccio brutto de via Merulana || Carlo Emilio Gadda
+|-
+| Alberi sapienti, antiche foreste. Come guardare, ascoltare e avere cura del bosco || Daniele Zovi
+|-
+| Nuovi lineamenti di economia politica || Marcella Corsi
+|-
+| Il tempo ritrovato || Marcel Proust
+|-
+| Il capitalismo della sorveglianza. Il futuro dell'umanità nell'era dei nuovi poteri || Shoshana Zuboff
+|-
+| Albertine scomparsa || Marcel Proust
+|-
+| La Prigioniera || Marcel Proust
+|-
+| Come sono diventato stupido || Martin Page
+|-
+| Colpi di scure e sensi di colpa. Storia del disboscamento della Sardegna dalle origini a oggi || Fiorenzo Caterini
+|-
+| Sodoma e Gomorra || Marcel Proust
+|-
+| Come Proust può cambiarvi la vita || Alain de Botton
+|-
+| Alla ricerca del tempo perduto. La parte di Guermantes || Marcel Proust
+|-
+| Uccideresti l'uomo grasso? Il dilemma etico del male minore || David Edmonds
 |}
 ==2020==
 {| class="wikitable"
