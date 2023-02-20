@@ -172,7 +172,7 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |}
 ==2020==
 {| class="wikitable"
-! Il Medioevo raccontato da Jacques Le Goff !! Jacques Le Goff
+| Il Medioevo raccontato da Jacques Le Goff || Jacques Le Goff
 |-
 | Gli Unni || Timo Stickler
 |-
