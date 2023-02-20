@@ -171,10 +171,97 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 |[[Romanzo]]
 |}
 ==2020==
-[[Il nome della rosa]]| [[Umberto Eco]]
-==Anni precedenti==
-[[Finzioni]] [[Jorge Louis Borges]]
-[[Altre inquisizioni]] [[Jorge Louis Borges]]
+{| class="wikitable"
+! Il Medioevo raccontato da Jacques Le Goff !! Jacques Le Goff
+|-
+| Gli Unni || Timo Stickler
+|-
+| Good Economics for Hard Times: Better Answers to Our Biggest Problems || Abhijit V. Banerjee
+|-
+| Macchine come me || Ian McEwan
+|-
+| La mia rivoluzione || Johan Cruyff
+|-
+| Pensieri lenti e veloci || Daniel Kahneman
+|-
+| Ten Lessons for a Post-Pandemic World || Fareed Zakaria
+|-
+| Oltre il giardino || Jerzy Kosiński
+|-
+| All'ombra delle fanciulle in fiore || Marcel Proust
+|-
+| L'uovo alla kok: Ricette, curiosità, segreti di alta e bassa cucina || Aldo Buzzi
+|-
+| Medioevo simbolico || Michel Pastoureau
+|-
+| Troppo intelligenti per essere felici || Jeanne Siaud-Facchin
+|-
+| Mio fratello rincorre i dinosauri || Giacomo Mazzariol
+|-
+| A riveder le stelle || Aldo Cazzullo
+|-
+| Commodore: A Company on the Edge || Brian  Bagnall
+|-
+| Sostiene Pereira || Antonio Tabucchi
+|-
+| How To Think Like Leonardo Da Vinci: Seven Steps To Every Day Genius || Michael J. Gelb
+|-
+| L'amica geniale || Elena Ferrante
+|-
+| Citarsi addosso || Woody Allen
+|-
+| Vita di Leonardo || Bruno Nardini
+|-
+| La misura del mondo || Daniel Kehlmann
+|-
+| A proposito di niente || Woody Allen
+|-
+| Il nano || Pär Lagerkvist
+|-
+| Passavamo sulla terra leggeri || Sergio Atzeni
+|-
+| La società a costo marginale zero || Jeremy Rifkin
+|-
+| Dalla parte di Swann (Alla ricerca del tempo perduto, #1) || Marcel Proust
+|-
+| Cecità || José Saramago
+|-
+| The Rosie Project (Don Tillman, #1) || Graeme Simsion
+|-
+| L'atlante delle nuvole || David Mitchell
+|-
+| Rivoluzionario per caso: Come ho creato Linux (solo per divertirmi) || Linus Torvalds
+|-
+| Sorvegliare e punire: Nascita della prigione || Michel Foucault
+|-
+| La società signorile di massa || Luca Ricolfi
+|-
+| Il nome della rosa || Umberto Eco
+|-
+| Clough: The Autobiography || Brian Howard Clough
+|-
+| Benedetta economia. Benedetto di Norcia e Francesco d'Assisi nella storia economica europea || Luigino Bruni
+|-
+| Viki che voleva andare a scuola || Fabrizio Gatti
+|-
+| Sovietistan. Un viaggio in Asia centrale || Erika Fatland
+|-
+| sardegna spagnola || Giancarlo Sorgia
+|-
+| Giocati dal caso: Il ruolo della fortuna nella finanza e nella vita || Nassim Nicholas Taleb
+|-
+| Il pensiero meridiano || Franco Cassano
+|-
+| Un'estate con la Strega dell'Ovest e altri racconti || Kaho Nashiki
+|-
+| Il capitalismo e il sacro || Luigino Bruni
+|-
+| La versione di Barney || Mordecai Richler
+|-
+| Steve Jobs || Walter Isaacson
+|-
+| A cosa pensiamo quando pensiamo al calcio || Simon Critchley
+|}
 
 =Libri da leggere=
 {|
