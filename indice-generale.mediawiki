@@ -1,6 +1,24 @@
 L'indice generale contiene l'elenco completo dei libri letti e da leggere
 
 =Libri letti=
+==2023==
+{| class="wikitable"
+! Titolo
+! Autore
+| Il talento del cervello. 10 lezioni facili di neuroscienze || Michela Matteoli
+|-
+| Finché non aprirai quel libro || Michiko Aoyama
+|-
+| Il tuo secondo cervello || Tiago Forte
+|-
+| Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones || James Clear
+|-
+| Il ventre di Napoli || Matilde Serao
+|-
+| Ogni giorno è un buon giorno: Quindici gioie che il tè mi ha insegnato || Noriko Morishita
+|}
+
+
 ==2022==
 {| class="wikitable"
 ! Titolo
