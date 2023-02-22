@@ -5,6 +5,7 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 {| class="wikitable"
 ! Titolo
 ! Autore
+|-
 | Il talento del cervello. 10 lezioni facili di neuroscienze || Michela Matteoli
 |-
 | Finché non aprirai quel libro || Michiko Aoyama
