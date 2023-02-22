@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Titolo
 ! Autore
 |-
+| Il mondo nuovo || Aldous Huxley
+|-
 | Il talento del cervello. 10 lezioni facili di neuroscienze || Michela Matteoli
 |-
 | Finché non aprirai quel libro || Michiko Aoyama
