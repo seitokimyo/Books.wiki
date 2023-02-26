@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 ! Titolo
 ! Autore
 |-
+| La forza della gentilezza || Piero Ferrucci
+|-
 | Il mondo nuovo || Aldous Huxley
 |-
 | Il talento del cervello. 10 lezioni facili di neuroscienze || Michela Matteoli
