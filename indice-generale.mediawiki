@@ -308,6 +308,4 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Autore
 |-
 | The 7 Habits of Highly Effective People || Stephen R. Covey
-|-
-| Riga 2, cella 1
 |}
