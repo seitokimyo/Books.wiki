@@ -8,10 +8,38 @@
 =Perché l'ho letto=
 Ho letto questo libro perché è stato molto consigliato da molti amici e colleghi come una risorsa utile per migliorare la produttività e la gestione del tempo.
 
+=le 7 abitudini=
+==Habit 1: Sii Proattivo==
+L’abitudine della responsabilità personale. Concentrarsi e agire su ciò che si può controllare e influenzare, invece che su quello su cui non si può agire.
+
+==Habit 2: Inizia con la Fine in Testa==
+L’abitudine della visione personale. Definire misure chiare di successo e un piano per raggiungerlo.
+
+==Habit 3: Metti in Ordine le Priorità==
+
+L’abitudine del management personale. Stabilire le priorità e raggiungere gli obiettivi più importanti, invece di reagire costantemente alle urgenze.
+
+==Habit 4: Pensa Vinco-Vinci==
+
+L’abitudine del beneficio reciproco. Collaborare più efficacemente, costruendo relazioni ad alta affidabilità.
+
+==Habit 5: Cerca Prima di Capire, Poi di Farti Capire==
+
+L’abitudine della comunicazione empatica. Influenzare gli altri grazie alla profonda conoscenza dei loro bisogni e delle loro prospettive.
+
+==Habit 6: Sinergizza==
+
+L’abitudine della cooperazione creativa. Sviluppare soluzioni innovative in grado di far leva sulla diversità e sulla soddisfazione dei principali stakeholders.
+
+==Habit 7: Affila la Lama==
+
+L’abitudine del rinnovamento quotidiano. Accrescere la motivazione, l’energia e il rapporto vita professionale/vita personale, trovando il tempo necessario ad attività in grado di rinnovare se stessi.
+
 =Contenuti notevoli=
 *Il libro presenta sette abitudini fondamentali per diventare altamente efficaci, che vanno dalla gestione del proprio tempo alla creazione di relazioni efficaci con gli altri.
 *Covey incoraggia i lettori a concentrarsi sulla "vittoria privata" prima di pensare alla "vittoria pubblica", ovvero a sviluppare il proprio carattere e le proprie abilità prima di cercare il successo esterno.
 *Una parte importante del libro è la presentazione di una matrice di gestione del tempo che aiuta a distinguere tra attività urgenti e importanti.
+
 
 =Approfondimenti=
 *[[wikipedia:Stephen Covey|Pagina di Stephen Covey su Wikipedia]]
