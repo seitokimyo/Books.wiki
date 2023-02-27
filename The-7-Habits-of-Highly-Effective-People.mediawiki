@@ -18,7 +18,7 @@ Il maturity continuum descrive quattro livelli di maturità, attraverso i quali 
 
 I quattro livelli del maturity continuum sono i seguenti:
 
-Dipendenza: in questo livello, una persona dipende dagli altri per soddisfare i propri bisogni e desideri. La persona non ha ancora sviluppato un senso di responsabilità personale e tende a incolpare gli altri per le proprie difficoltà.
+'''Dipendenza''': in questo livello, una persona dipende dagli altri per soddisfare i propri bisogni e desideri. La persona non ha ancora sviluppato un senso di responsabilità personale e tende a incolpare gli altri per le proprie difficoltà.
 
 Indipendenza: in questo livello, la persona sviluppa un senso di responsabilità personale e diventa autonoma. La persona impara a prendersi cura di se stessa e a fare le proprie scelte in modo indipendente.
 
