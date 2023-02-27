@@ -1,4 +1,4 @@
-L'indice generale contiene l'elenco completo dei libri letti e da leggere
+L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 
 =Libri letti=
 ==2023==
@@ -302,10 +302,12 @@ L'indice generale contiene l'elenco completo dei libri letti e da leggere
 | A cosa pensiamo quando pensiamo al calcio || Simon Critchley
 |}
 
-=Libri da leggere=
-{|
+=Libri in lettura=
+{| class="wikitable"
+! Titolo
+! Autore
 |-
-| Riga 1, cella 1
+| The 7 Habits of Highly Effective People || Stephen R. Covey
 |-
 | Riga 2, cella 1
 |}
