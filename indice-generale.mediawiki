@@ -277,7 +277,7 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 |-
 | Il nome della rosa || Umberto Eco
 |-
-| Clough: The Autobiography || Brian Howard Clough
+| [[Clough: The Autobiography]] || Brian Howard Clough
 |-
 | Benedetta economia. Benedetto di Norcia e Francesco d'Assisi nella storia economica europea || Luigino Bruni
 |-
@@ -285,7 +285,7 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 |-
 | Sovietistan. Un viaggio in Asia centrale || Erika Fatland
 |-
-| sardegna spagnola || Giancarlo Sorgia
+| Sardegna spagnola || Giancarlo Sorgia
 |-
 | Giocati dal caso: Il ruolo della fortuna nella finanza e nella vita || Nassim Nicholas Taleb
 |-
