@@ -39,9 +39,13 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 |-
 | La regola del rischio || Matteo Severgnini
 |-
+| Mindfulness per principianti || Jon Kabat-Zinn
+|-
 | La bellezza e l'anima: Come l'esperienza del bello cambia la nostra vita || Piero Ferrucci
 |-
-| The Science of Nutrition: Debunk the Diet Myths and Learn How to Eat Well for Health and Happiness || Rhiannon Lambert
+| Io e Proust|| MIchael Uras
+|-
+| La scienza della nutrizione|| Rhiannon Lambert
 |-
 | Saggi su Proust || Bernard de Fallois
 |-
@@ -52,6 +56,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 | Il cervello felice || John  Arden
 |-
 | Il metodo Ongaro || Filippo Ongaro
+|-
+| Fiori per Algernon || Daniel Keyes
 |-
 | Breviario di resistenza alimentare. 64 regole per mangiare bene || Michael Pollan
 |-
