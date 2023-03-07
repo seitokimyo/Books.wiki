@@ -1,7 +1,7 @@
 ==Informazioni essenziali==
-'''Titolo:''' Parlarne tra amici
-'''Autore:''' Sally Rooney
-'''Data di pubblicazione:''' 2021
+'''Titolo:''' Parlarne tra amici<br>
+'''Autore:''' Sally Rooney<br>
+'''Data di pubblicazione:''' 2021<br>
 '''Editore:''' Einaudi
 
 ==Genere==
