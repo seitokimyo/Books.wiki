@@ -59,6 +59,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 |-
 | Fiori per Algernon || Daniel Keyes
 |-
+| I miei giorni alla libreria Morisaki || Yagisawa, Satoshi
+|-
 | Breviario di resistenza alimentare. 64 regole per mangiare bene || Michael Pollan
 |-
 | Le otto montagne || Paolo Cognetti
@@ -70,6 +72,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 | From Strength to Strength: Finding Success, Happiness, and Deep Purpose in the Second Half of Life || Arthur C. Brooks
 |-
 | Il grande Gatsby || F. Scott Fitzgerald
+|-
+| Libri che mi hanno rovinato la vita e altri amori malinconici || Daria Bignardi
 |-
 | La luce smeraldo nell'aria || Donald Antrim
 |-
