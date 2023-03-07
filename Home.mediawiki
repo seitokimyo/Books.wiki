@@ -2,6 +2,7 @@ Questa è la pagina di partenza del wiki books di Seito Kimyo. Il Wiki è dedica
 
 =Elenchi=
 [[indice generale]] riporta l'elenco completo dei libri letti ed in lettura dal 2020
+
 [[indice delle reading list]] riporta l'elenco delle reading list 
 
 =Repository=
