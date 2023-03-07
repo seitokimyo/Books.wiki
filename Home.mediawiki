@@ -1,10 +1,14 @@
 Questa è la pagina di partenza del wiki books di Seito Kimyo. Il Wiki è dedicato a documentare l'attività di lettura di Seito. 
+
+=Elenchi=
+[[indice generale]] riporta l'elenco completo dei libri letti ed in lettura dal 2020
+[[indice delle reading list]] riporta l'elenco delle reading list 
+
 =Repository=
 Nella Repository sono disponibili i file con l'elenco delle letture e presto verrà avviata una sperimentazione per rendere disponibili i file con le note della lettura degli ebooks. Nel 2022 il repository sarà sostituito dalle schede di goodread
 =Tipi di schede=
 Ci sono vari tipi di schede: le schede libro, quelle di reading list, quelle degli autori e quelle tematiche.
-=Indici=
-Ci sono anche vari tipi di indici: l' [[indice generale]] che riporta l'elenco completo dei libri suddivisi in varie categorie, l' [[indice delle reading list]] e quella degli autori.
+
 =Metodologie=
 Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i [[principi per selezionare le letture]]. Ecco le [[linee guida per le letture 2022]]
  
