@@ -6,6 +6,10 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| Parlarne tra amici || Rooney, Sally
+|-
+| Spatriati || Mario Desiati
+|-
 | La forza della gentilezza || Piero Ferrucci
 |-
 | Il mondo nuovo || Aldous Huxley
