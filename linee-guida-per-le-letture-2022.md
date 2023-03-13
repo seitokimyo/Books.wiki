@@ -5,4 +5,3 @@ Le linee guida sono quindi molto semplici:
 - **scrivere**. Questo è un punto che risponde alla necessità di fissare meglio le letture, di ricordarle con più efficacia, di legarle tra loro, di definire i percorsi. Può prendere la forma di un [[diario di lettura]], di brevi saggi, di appunti. Quest'anno lettura e scrittura saranno più integrate tra di loro. Questa è la seconda regola delle linee guida;
 - **scoprire**. Gruppi di lettura, social (twitter, youtube, instagram), bibliografie, riviste, passaparola, visite in libreria. Ci sono molte fonti per scoprire nuovi libri. In parte questa regola completa quella di definire. In parte le è antitetica. Anche parte di tutto questo percorso di scoperta potrà essere trasposto sul [[diario di lettura]].
 <br>
-[[Gennaio 2022]]
