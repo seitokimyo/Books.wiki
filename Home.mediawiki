@@ -11,10 +11,11 @@ Nella Repository sono disponibili i file con l'elenco delle letture e presto ver
 Ci sono vari tipi di schede: le schede libro, quelle di reading list, quelle degli autori e quelle tematiche.
 
 =Metodologie=
-Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i [[principi per selezionare le letture]]. Ecco le [[Linee guida per le letture 2023]]
+Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i . Ecco le [[Linee guida per le letture 2023]]
 
-Archivio: [[linee guida per le letture 2022]]
- 
+==Archivio==
+[[linee guida per le letture 2022]]
+[[principi per selezionare le letture]]
 
  
 
