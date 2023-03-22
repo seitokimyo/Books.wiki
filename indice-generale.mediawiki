@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Fame d'aria]] || Daniele Mencarelli
+|-
 | [[Mi limitavo ad amare te]] || Rosella Postorino
 |-
 | [[Parlarne tra amici]] || Sally Rooney
