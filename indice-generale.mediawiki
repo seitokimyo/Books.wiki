@@ -325,7 +325,7 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
-[[La Sibilla. Vita di Joyce Lussu]] || Stephen R. Covey
+| [[La Sibilla. Vita di Joyce Lussu]] || Silvia Ballestra
 |-
 | [[The 7 Habits of Highly Effective People]] || Stephen R. Covey
 |-
