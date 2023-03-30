@@ -16,6 +16,8 @@ Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modali
 Nella Repository sono disponibili i file con l'elenco delle letture e presto verrà avviata una sperimentazione per rendere disponibili i file con le note della lettura degli ebooks. Nel 2022 il repository sarà sostituito dalle schede di goodread
 =Tipi di schede=
 Ci sono vari tipi di schede: le [[schede di lettura]], quelle di reading list, quelle degli autori e quelle tematiche.
+=Appunti=
+E' disponibile anche una pagina che raccoglie più in generale [[appunti di lettura 2023]]
 
 
 
