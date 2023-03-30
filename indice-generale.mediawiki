@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Storia della pasta in dieci piatti. Dai tortellini alla carbonara]] || Luca Cesari
+|-
 | [[La Sibilla. Vita di Joyce Lussu]] || Silvia Ballestra
 |-
 | [[Fame d'aria]] || Daniele Mencarelli
