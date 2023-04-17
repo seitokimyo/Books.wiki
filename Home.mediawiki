@@ -5,7 +5,8 @@ Questa è la pagina di partenza del wiki books di Seito Kimyo. Il Wiki è dedica
 
 [[indice delle reading list]] riporta l'elenco delle reading list 
 =Metodologie=
-Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i . Ecco le [[Linee guida per le letture 2023]]
+Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i . Ecco le [[Linee guida per le letture 2023]]<br>
+[[Linee guida progetto Classici]]
 
 ==Archivio metodologie==
 [[linee guida per le letture 2022]]
