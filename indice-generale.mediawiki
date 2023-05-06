@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Ferrovie del Messico]] || Gian Marco Griffi
+|-
 | [[Dove non mi hai portata: Mia madre, un caso di cronaca]] || Maria Grazia Calandrone
 |-
 | [[Come d'aria]] || Ada D'Adamo
@@ -338,8 +340,6 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 {| class="wikitable"
 ! Titolo
 ! Autore
-|-
-| [[Ferrovie del Messico]] || Gian Marco Griffi
 |-
 | [[The 7 Habits of Highly Effective People]] || Stephen R. Covey
 |-
