@@ -6,6 +6,10 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[il continente bianco]] || Andrea Tarabbia
+|-
+| [[Cassandra a Mogadiscio]] || Igiaba Sciego
+|-
 | [[Ferrovie del Messico]] || Gian Marco Griffi
 |-
 | [[Dove non mi hai portata: Mia madre, un caso di cronaca]] || Maria Grazia Calandrone
