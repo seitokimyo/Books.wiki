@@ -6,6 +6,9 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Su un altro pianeta: C'è un futuro per l'umanità fuori dalla Terra?]] || Amedeo Balbi
+|-	
+
 | [[Il continente bianco]] || Andrea Tarabbia
 |-
 | [[Cassandra a Mogadiscio]] || Igiaba Sciego
