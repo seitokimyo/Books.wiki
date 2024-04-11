@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Centomillioni]] || Marta Cai
+|-
 | [[Su un altro pianeta: C'è un futuro per l'umanità fuori dalla Terra?]] || Amedeo Balbi
 |-	
 
