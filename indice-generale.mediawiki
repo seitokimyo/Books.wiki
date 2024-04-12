@@ -1,6 +1,15 @@
 L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 
 =Libri letti=
+==2024==
+{| class="wikitable"
+! Titolo
+! Autore
+|-
+| [[Romanzo senza umani]] || Paolo di Paolo
+|-
+| Cuore nero || Silvia Avallone
+|}
 ==2023==
 {| class="wikitable"
 ! Titolo
