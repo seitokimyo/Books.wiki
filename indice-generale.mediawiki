@@ -6,6 +6,8 @@ L'indice generale contiene l'elenco completo dei libri letti ed in lettura
 ! Titolo
 ! Autore
 |-
+| [[Che significa diventare adulti?]] || Banana Yoshimoto
+|-
 | [[Romanzo senza umani]] || Paolo di Paolo
 |-
 | Cuore nero || Silvia Avallone
