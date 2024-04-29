@@ -3,7 +3,7 @@ Questa è la pagina di partenza del wiki books di Seito Kimyo. Il Wiki è dedica
 =Elenchi=
 [[indice generale]] riporta l'elenco completo dei libri letti ed in lettura dal 2020
 <br>[[100 libri]] 100 libri da leggere assolutamente (secondo me)
-[[indice delle reading list]] riporta l'elenco delle reading list 
+<br>[[indice delle reading list]] riporta l'elenco delle reading list 
 =Metodologie=
 Le pagine di questo wiki, oltre che descrivere i libri letti, descrive le modalità di lettura, gli eventuali obiettivi di apprendimento, ed i . Ecco le [[Linee guida per le letture 2023]]<br>
 [[Linee guida progetto Classici]]
